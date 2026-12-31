@@ -88,3 +88,7 @@ must read back every byte under the same names; what mtools writes, this library
 
 On hardware (an RP2350 board): a format test formats a 32 GB SD card and writes/reads a tree of files (2765 checks,
 0 failures); a log-store test runs the store on 256 KB of the board's flash and is reset at random moments.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
